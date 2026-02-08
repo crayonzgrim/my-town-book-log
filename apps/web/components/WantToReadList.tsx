@@ -1,7 +1,10 @@
-import Link from "next/link";
+"use client";
+
+import { useTranslations } from "next-intl";
 import { BookCoverPlaceholder } from "./BookCoverPlaceholder";
 import { PlusIcon } from "./icons";
 import { SectionHeader } from "./SectionHeader";
+import { Link } from "../i18n/navigation";
 
 interface WantToReadBook {
   id: string;
@@ -18,9 +21,14 @@ const MOCK_WANT_TO_READ: WantToReadBook[] = [
 ];
 
 export function WantToReadList() {
+  const t = useTranslations();
+
   return (
     <section className="space-y-4">
-      <SectionHeader title="읽을 예정인 책" moreHref="/my-books/want-to-read" />
+      <SectionHeader
+        title={t("home.wantToRead")}
+        moreHref="/my-books/want-to-read"
+      />
 
       <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
         <div className="flex gap-4">
@@ -36,7 +44,6 @@ export function WantToReadList() {
             </div>
           ))}
 
-          {/* Add Book Card */}
           <div className="w-32 shrink-0 sm:w-36">
             <Link
               href="/search"
@@ -44,7 +51,9 @@ export function WantToReadList() {
             >
               <PlusIcon className="h-8 w-8 text-text-tertiary" />
             </Link>
-            <p className="text-sm font-medium text-primary">책 추가하기</p>
+            <p className="text-sm font-medium text-primary">
+              {t("common.addBook")}
+            </p>
           </div>
         </div>
       </div>

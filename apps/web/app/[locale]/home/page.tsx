@@ -1,6 +1,6 @@
-import { CurrentlyReading } from "../../components/CurrentlyReading";
-import { MyBooksSection } from "../../components/MyBooksSection";
-import { WantToReadList } from "../../components/WantToReadList";
+import { CurrentlyReading } from "../../../components/CurrentlyReading";
+import { MyBooksSection } from "../../../components/MyBooksSection";
+import { WantToReadList } from "../../../components/WantToReadList";
 
 export default function HomePage() {
   return (

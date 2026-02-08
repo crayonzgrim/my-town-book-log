@@ -1,18 +1,20 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
 import { BookOpenIcon } from "./icons";
+import { LanguageSelector } from "./LanguageSelector";
+import { Link, usePathname } from "../i18n/navigation";
 
-const NAV_ITEMS = [
-  { label: "Home", href: "/home" },
-  { label: "My Books", href: "/my-books" },
-  { label: "Book Lists", href: "/book-lists" },
-  { label: "Search", href: "/search" },
+const NAV_KEYS = [
+  { key: "home", href: "/home" },
+  { key: "myBooks", href: "/my-books" },
+  { key: "bookLists", href: "/book-lists" },
+  { key: "search", href: "/search" },
 ] as const;
 
 export function Header() {
   const pathname = usePathname();
+  const t = useTranslations("nav");
 
   return (
     <header className="sticky top-0 z-50 border-b border-border-light bg-base-white">
@@ -25,7 +27,7 @@ export function Header() {
 
         {/* Navigation - desktop */}
         <nav className="hidden items-center gap-8 md:flex">
-          {NAV_ITEMS.map((item) => {
+          {NAV_KEYS.map((item) => {
             const isActive = pathname.startsWith(item.href);
             return (
               <Link
@@ -35,14 +37,15 @@ export function Header() {
                   isActive ? "text-primary" : "text-text-secondary"
                 }`}
               >
-                {item.label}
+                {t(item.key)}
               </Link>
             );
           })}
         </nav>
 
-        {/* User */}
+        {/* Right side */}
         <div className="flex items-center gap-3">
+          <LanguageSelector />
           <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-sm font-semibold text-white">
             J
           </div>

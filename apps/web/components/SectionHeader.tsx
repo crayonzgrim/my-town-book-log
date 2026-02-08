@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "../i18n/navigation";
 
 interface SectionHeaderProps {
   title: string;
@@ -6,6 +7,8 @@ interface SectionHeaderProps {
 }
 
 export function SectionHeader({ title, moreHref }: SectionHeaderProps) {
+  const t = useTranslations("common");
+
   return (
     <div className="flex items-center justify-between">
       <h2 className="text-lg font-bold text-text-primary">{title}</h2>
@@ -14,7 +17,7 @@ export function SectionHeader({ title, moreHref }: SectionHeaderProps) {
           href={moreHref}
           className="text-sm font-medium text-primary hover:text-primary-hover"
         >
-          더보기
+          {t("more")}
         </Link>
       )}
     </div>

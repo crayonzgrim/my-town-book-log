@@ -1,0 +1,58 @@
+{
+  "common": {
+    "more": "See more",
+    "save": "Save",
+    "cancel": "Cancel",
+    "addBook": "Add a book",
+    "register": "+ Register",
+    "back": "Go back",
+    "totalBooks": "{count} total",
+    "startedAt": "Started: {date}",
+    "close": "Close"
+  },
+  "nav": {
+    "home": "Home",
+    "myBooks": "My Books",
+    "bookLists": "Book Lists",
+    "search": "Search"
+  },
+  "home": {
+    "currentlyReading": "Currently Reading",
+    "wantToRead": "Want to Read",
+    "myBooks": "My Books",
+    "bookTitle": "Enter book title",
+    "author": "Author",
+    "progress": "{percent}% complete · {current}/{total} pages",
+    "updateProgress": "Update Progress",
+    "readBooks": "Read Books",
+    "dnf": "Did Not Finish (DNF)",
+    "stopRead": "Stop Read"
+  },
+  "progressDialog": {
+    "currentPage": "Current page",
+    "totalPages": "{total} pages",
+    "percentComplete": "{percent}% complete",
+    "addPages": "+{count} pages",
+    "markComplete": "Done",
+    "changeStatus": "Change reading status",
+    "statusReading": "Reading",
+    "statusComplete": "Complete",
+    "statusStopped": "Stopped",
+    "statusDnf": "DNF"
+  },
+  "registration": {
+    "breadcrumb": "Book Registration",
+    "title": "Register a Book",
+    "subtitle": "Search and register a book you want to read or are currently reading",
+    "searchPlaceholder": "Search by title, author, or ISBN...",
+    "searchButton": "Search",
+    "searchResults": "Search Results ({count})",
+    "alreadyRegistered": "Already registered",
+    "optionsTitle": "Registration Options",
+    "optionWantToRead": "Want to Read",
+    "optionWantToReadDesc": "Register as a book to read later",
+    "optionCurrentlyReading": "Currently Reading",
+    "optionCurrentlyReadingDesc": "Register as a book you're reading now",
+    "optionHint": "Select a book, then choose a registration option. You can change the status later."
+  }
+}

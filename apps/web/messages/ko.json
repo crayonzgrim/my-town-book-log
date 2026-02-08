@@ -1,0 +1,58 @@
+{
+  "common": {
+    "more": "더보기",
+    "save": "저장하기",
+    "cancel": "취소",
+    "addBook": "책 추가하기",
+    "register": "+ 등록하기",
+    "back": "뒤로가기",
+    "totalBooks": "총 {count}권",
+    "startedAt": "시작일: {date}",
+    "close": "닫기"
+  },
+  "nav": {
+    "home": "Home",
+    "myBooks": "My Books",
+    "bookLists": "Book Lists",
+    "search": "Search"
+  },
+  "home": {
+    "currentlyReading": "현재 읽고 있는 책",
+    "wantToRead": "읽을 예정인 책",
+    "myBooks": "My Books",
+    "bookTitle": "책 제목을 입력하세요",
+    "author": "저자명",
+    "progress": "{percent}% 완료 · {current}/{total} 페이지",
+    "updateProgress": "진행 상황 업데이트",
+    "readBooks": "Read Books",
+    "dnf": "Did Not Finish (DNF)",
+    "stopRead": "Stop Read"
+  },
+  "progressDialog": {
+    "currentPage": "현재 페이지",
+    "totalPages": "{total} 페이지",
+    "percentComplete": "{percent}% 완료",
+    "addPages": "+{count} 페이지",
+    "markComplete": "완독",
+    "changeStatus": "독서 상태 변경",
+    "statusReading": "읽는 중",
+    "statusComplete": "완독",
+    "statusStopped": "읽기 중단",
+    "statusDnf": "DNF"
+  },
+  "registration": {
+    "breadcrumb": "읽을 책 등록",
+    "title": "읽을 책 등록하기",
+    "subtitle": "읽을 예정이거나 현재 읽고 있는 책을 검색하여 등록하세요",
+    "searchPlaceholder": "책 제목, 저자, ISBN으로 검색...",
+    "searchButton": "검색",
+    "searchResults": "검색 결과 ({count}권)",
+    "alreadyRegistered": "이미 등록됨",
+    "optionsTitle": "등록 옵션",
+    "optionWantToRead": "읽을 예정",
+    "optionWantToReadDesc": "나중에 읽을 책으로 등록",
+    "optionCurrentlyReading": "현재 읽고 있는 책",
+    "optionCurrentlyReadingDesc": "지금 읽고 있는 책으로 등록",
+    "optionHint": "책을 선택한 후 등록 옵션을 선택하세요. 등록 후에도 상태를 변경할 수 있습니다."
+  }
+}

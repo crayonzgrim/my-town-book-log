@@ -8,7 +8,8 @@
     "back": "뒤로가기",
     "totalBooks": "총 {count}권",
     "startedAt": "시작일: {date}",
-    "close": "닫기"
+    "close": "닫기",
+    "registeredAt": "등록일: {date}"
   },
   "nav": {
     "home": "Home",
@@ -39,6 +40,57 @@
     "statusComplete": "완독",
     "statusStopped": "읽기 중단",
     "statusDnf": "DNF"
+  },
+  "bookInfoDialog": {
+    "title": "책 정보",
+    "pages": "페이지",
+    "pageCount": "{count}쪽",
+    "genre": "장르",
+    "published": "출간일",
+    "description": "간단 소개",
+    "startReading": "읽기 시작",
+    "viewDetail": "상세 정보",
+    "removeFromList": "목록에서 제거"
+  },
+  "addBookDialog": {
+    "title": "책 추가하기",
+    "searchLabel": "책 검색",
+    "searchPlaceholder": "책 제목, 저자, ISBN으로 검색",
+    "searchButton": "검색",
+    "searchResults": "검색 결과",
+    "selectedBooks": "선택된 책",
+    "addToLibrary": "내 서재에 추가"
+  },
+  "bookLists": {
+    "title": "Book Lists",
+    "subtitle": "다양한 주제별 큐레이션된 도서 목록을 탐색해보세요",
+    "bookCount": "{count}권",
+    "lists": {
+      "best-books-ever": {
+        "title": "Best Books Ever",
+        "description": "역대 가장 사랑받는 도서 모음. 시대를 초월한 명작들을 만나보세요."
+      },
+      "must-read-once": {
+        "title": "최소 1번은 읽어야할 책",
+        "description": "인생에서 반드시 한 번은 읽어야 할 필독서 목록입니다."
+      },
+      "best-ya-books": {
+        "title": "BEST 청소년 도서",
+        "description": "청소년이 읽기 좋은 감동적이고 교훈적인 도서 모음입니다."
+      },
+      "best-book-boyfriends": {
+        "title": "BEST Book Boyfriends",
+        "description": "소설 속 가장 매력적인 남자 주인공들이 등장하는 책 모음."
+      },
+      "best-2000s": {
+        "title": "Best Books of the Decade: 2000s",
+        "description": "2000년대를 대표하는 최고의 도서들을 모았습니다."
+      },
+      "what-to-read-next": {
+        "title": "What to Read Next",
+        "description": "다음에 읽을 책을 고민 중이라면 이 목록을 참고하세요."
+      }
+    }
   },
   "registration": {
     "breadcrumb": "읽을 책 등록",

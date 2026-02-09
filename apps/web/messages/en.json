@@ -8,7 +8,8 @@
     "back": "Go back",
     "totalBooks": "{count} total",
     "startedAt": "Started: {date}",
-    "close": "Close"
+    "close": "Close",
+    "registeredAt": "Registered: {date}"
   },
   "nav": {
     "home": "Home",
@@ -39,6 +40,57 @@
     "statusComplete": "Complete",
     "statusStopped": "Stopped",
     "statusDnf": "DNF"
+  },
+  "bookInfoDialog": {
+    "title": "Book Info",
+    "pages": "Pages",
+    "pageCount": "{count}p",
+    "genre": "Genre",
+    "published": "Published",
+    "description": "Description",
+    "startReading": "Start Reading",
+    "viewDetail": "Details",
+    "removeFromList": "Remove"
+  },
+  "addBookDialog": {
+    "title": "Add a Book",
+    "searchLabel": "Book Search",
+    "searchPlaceholder": "Search by title, author, or ISBN",
+    "searchButton": "Search",
+    "searchResults": "Search Results",
+    "selectedBooks": "Selected Books",
+    "addToLibrary": "Add to My Library"
+  },
+  "bookLists": {
+    "title": "Book Lists",
+    "subtitle": "Explore curated book collections across various topics",
+    "bookCount": "{count} books",
+    "lists": {
+      "best-books-ever": {
+        "title": "Best Books Ever",
+        "description": "A collection of the most beloved books of all time. Discover timeless classics."
+      },
+      "must-read-once": {
+        "title": "Must-Read Books",
+        "description": "Essential books everyone should read at least once in their lifetime."
+      },
+      "best-ya-books": {
+        "title": "BEST Young Adult Books",
+        "description": "A curated collection of inspiring and meaningful books for young adults."
+      },
+      "best-book-boyfriends": {
+        "title": "BEST Book Boyfriends",
+        "description": "Books featuring the most charming male protagonists in fiction."
+      },
+      "best-2000s": {
+        "title": "Best Books of the Decade: 2000s",
+        "description": "The best books that defined the 2000s decade."
+      },
+      "what-to-read-next": {
+        "title": "What to Read Next",
+        "description": "Not sure what to read? Check out this curated recommendation list."
+      }
+    }
   },
   "registration": {
     "breadcrumb": "Book Registration",

@@ -92,6 +92,22 @@
       }
     }
   },
+  "myBooks": {
+    "title": "My Books",
+    "tabRead": "Read Books",
+    "tabDnf": "DNF",
+    "readBooksTitle": "Read Books",
+    "readBooksCount": "{count} total",
+    "dnfTitle": "Did Not Finish (DNF)",
+    "dnfSubtitle": "Books you didn't finish reading",
+    "dnfCount": "{count} total",
+    "addBook": "+ Add",
+    "rating": "{rating}",
+    "completedAt": "Finished {date}",
+    "progressRead": "{percent}% read",
+    "emptyRead": "No completed books yet",
+    "emptyDnf": "Your DNF list is empty"
+  },
   "registration": {
     "breadcrumb": "Book Registration",
     "title": "Register a Book",

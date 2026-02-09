@@ -140,6 +140,30 @@
       "days": "{count}일 전"
     }
   },
+  "groupBook": {
+    "currentlyReading": "현재 읽는 중",
+    "readBy": "{date}까지 읽기",
+    "myProgress": "내 읽기 진행",
+    "currentPage": "현재 페이지",
+    "totalPages": "/ {total} 페이지",
+    "save": "저장",
+    "markComplete": "읽독완료",
+    "groupProgress": "그룹 진행률",
+    "progressStatus": "{total}명 중 {done}명 완료",
+    "comments": "코멘트",
+    "commentCount": "{count}개의 코멘트",
+    "commentPlaceholder": "이 책에 대한 생각을 공유해주세요...",
+    "writeComment": "코멘트 작성",
+    "readingMembers": "읽고 있는 멤버",
+    "percentDone": "{percent}% 완료",
+    "done": "완료",
+    "showMore": "+{count}명 더보기",
+    "timeAgo": {
+      "hours": "{count}시간 전",
+      "yesterday": "어제",
+      "days": "{count}일 전"
+    }
+  },
   "joinGroupDialog": {
     "title": "{name} 가입하기",
     "memberCount": "현재 회원 수: {count}명",
@@ -190,6 +214,58 @@
     "progressRead": "{percent}% 읽음",
     "emptyRead": "아직 완독한 책이 없습니다",
     "emptyDnf": "DNF 목록이 비어있습니다"
+  },
+  "groupHome": {
+    "breadcrumb": "Groups",
+    "description": "함께 읽고 성장하는 독서 모임입니다. 매주 새로운 책을 읽고 인사이트를 공유합니다.",
+    "stats": {
+      "members": "멤버 {count}명",
+      "booksRead": "읽은 책 {count}권",
+      "startedAt": "{date} 시작"
+    },
+    "nav": {
+      "activityFeed": "활동피드",
+      "members": "멤버",
+      "weeklyBook": "이번주 도서",
+      "leaderboard": "리더보드",
+      "recommendations": "다음 읽을 책 추천"
+    },
+    "weeklyBook": {
+      "deadline": "{date}까지 읽기",
+      "progressStatus": "{total}명 중 {done}명 완료"
+    },
+    "activity": {
+      "title": "최근 활동",
+      "completedBook": "{name}님이 [{book}]를 완독했습니다",
+      "sharedReview": "{name}님이 독서 후기를 공유했습니다",
+      "joinedGroup": "{name}님이 모임에 가입했습니다",
+      "startedBook": "{name}님이 [{book}] 읽기를 시작했습니다",
+      "updatedProgress": "{name}님이 [{book}] 진행 상황을 업데이트했습니다"
+    },
+    "members": {
+      "title": "모임 멤버",
+      "leader": "모임장",
+      "booksRead": "{count}권 완독",
+      "joined": "{date} 가입"
+    },
+    "leaderboard": {
+      "title": "이번 달 리더보드",
+      "rank": "{rank}위",
+      "booksRead": "{count}권 완독",
+      "pagesRead": "{count}페이지"
+    },
+    "recommendations": {
+      "title": "다음 읽을 책 추천",
+      "votedBy": "{count}명 추천",
+      "vote": "추천하기",
+      "voted": "추천함"
+    },
+    "timeAgo": {
+      "hours": "{count}시간 전",
+      "yesterday": "어제",
+      "days": "{count}일 전"
+    },
+    "settings": "설정"
   },
   "registration": {
     "breadcrumb": "읽을 책 등록",

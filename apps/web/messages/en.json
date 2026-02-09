@@ -140,6 +140,30 @@
       "days": "{count}d ago"
     }
   },
+  "groupBook": {
+    "currentlyReading": "Currently Reading",
+    "readBy": "Read by {date}",
+    "myProgress": "My Reading Progress",
+    "currentPage": "Current Page",
+    "totalPages": "/ {total} pages",
+    "save": "Save",
+    "markComplete": "Mark Complete",
+    "groupProgress": "Group Progress",
+    "progressStatus": "{done} of {total} finished",
+    "comments": "Comments",
+    "commentCount": "{count} comments",
+    "commentPlaceholder": "Share your thoughts on this book...",
+    "writeComment": "Write Comment",
+    "readingMembers": "Members Reading",
+    "percentDone": "{percent}% done",
+    "done": "Done",
+    "showMore": "+{count} more",
+    "timeAgo": {
+      "hours": "{count}h ago",
+      "yesterday": "Yesterday",
+      "days": "{count}d ago"
+    }
+  },
   "joinGroupDialog": {
     "title": "Join {name}",
     "memberCount": "Current members: {count}",
@@ -190,6 +214,58 @@
     "progressRead": "{percent}% read",
     "emptyRead": "No completed books yet",
     "emptyDnf": "Your DNF list is empty"
+  },
+  "groupHome": {
+    "breadcrumb": "Groups",
+    "description": "A reading group that grows together. We read new books every week and share insights.",
+    "stats": {
+      "members": "{count} members",
+      "booksRead": "{count} books read",
+      "startedAt": "Started {date}"
+    },
+    "nav": {
+      "activityFeed": "Activity Feed",
+      "members": "Members",
+      "weeklyBook": "This Week's Book",
+      "leaderboard": "Leaderboard",
+      "recommendations": "Book Recommendations"
+    },
+    "weeklyBook": {
+      "deadline": "Read by {date}",
+      "progressStatus": "{done} of {total} finished"
+    },
+    "activity": {
+      "title": "Recent Activity",
+      "completedBook": "{name} finished reading [{book}]",
+      "sharedReview": "{name} shared a book review",
+      "joinedGroup": "{name} joined the group",
+      "startedBook": "{name} started reading [{book}]",
+      "updatedProgress": "{name} updated progress on [{book}]"
+    },
+    "members": {
+      "title": "Group Members",
+      "leader": "Leader",
+      "booksRead": "{count} books read",
+      "joined": "Joined {date}"
+    },
+    "leaderboard": {
+      "title": "This Month's Leaderboard",
+      "rank": "#{rank}",
+      "booksRead": "{count} books read",
+      "pagesRead": "{count} pages"
+    },
+    "recommendations": {
+      "title": "Book Recommendations",
+      "votedBy": "{count} votes",
+      "vote": "Vote",
+      "voted": "Voted"
+    },
+    "timeAgo": {
+      "hours": "{count}h ago",
+      "yesterday": "Yesterday",
+      "days": "{count}d ago"
+    },
+    "settings": "Settings"
   },
   "registration": {
     "breadcrumb": "Book Registration",

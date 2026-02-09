@@ -1,8 +1,8 @@
-"use client";
+'use client';
 
-import { useTranslations } from "next-intl";
-import { BookCheckIcon, ChevronRightIcon } from "./icons";
-import { Link } from "../i18n/navigation";
+import { useTranslations } from 'next-intl';
+import { Link } from '../i18n/navigation';
+import { BookCheckIcon, ChevronRightIcon } from './icons';
 
 interface BookCategory {
   id: string;
@@ -12,9 +12,8 @@ interface BookCategory {
 }
 
 const MOCK_CATEGORIES: BookCategory[] = [
-  { id: "read", labelKey: "readBooks", href: "/my-books/read", count: 3 },
-  { id: "dnf", labelKey: "dnf", href: "/my-books/dnf", count: 2 },
-  { id: "stopped", labelKey: "stopRead", href: "/my-books/stopped", count: 1 },
+  { id: 'read', labelKey: 'readBooks', href: '/my-books?tab=read', count: 6 },
+  { id: 'dnf', labelKey: 'dnf', href: '/my-books?tab=dnf', count: 4 }
 ];
 
 function MiniBookPlaceholder() {
@@ -24,11 +23,11 @@ function MiniBookPlaceholder() {
 }
 
 export function MyBooksSection() {
-  const t = useTranslations("home");
+  const t = useTranslations('home');
 
   return (
     <section className="space-y-4">
-      <h2 className="text-lg font-bold text-text-primary">{t("myBooks")}</h2>
+      <h2 className="text-lg font-bold text-text-primary">{t('myBooks')}</h2>
 
       <div className="space-y-3">
         {MOCK_CATEGORIES.map((category) => (
@@ -41,12 +40,12 @@ export function MyBooksSection() {
               <BookCheckIcon className="h-5 w-5 text-text-secondary" />
             </div>
 
-            <span className="flex-1 text-sm font-semibold text-text-primary sm:text-base">
+            <span className="flex-1 text-sm font-semibold text-text-primary">
               {t(category.labelKey)}
             </span>
 
             <div className="hidden gap-2 sm:flex">
-              {Array.from({ length: Math.min(category.count, 3) }).map(
+              {Array.from({ length: Math.min(category.count, 10) }).map(
                 (_, i) => (
                   <MiniBookPlaceholder key={i} />
                 )

@@ -64,6 +64,11 @@ book-log-turbo/
 - 폴더: kebab-case (`book-detail/`)
 - 상수: UPPER_SNAKE_CASE
 
+### 아이콘
+- **lucide-react만 사용** (`import { Star, BookCheck, ... } from "lucide-react"`)
+- 커스텀 SVG 아이콘 직접 만들지 않기
+- `components/icons.tsx`의 기존 커스텀 아이콘은 점진적으로 lucide-react로 교체
+
 ### Import 순서
 1. React/Next.js
 2. 외부 라이브러리
@@ -116,3 +121,4 @@ book-log-turbo/
 
 - **반복 문제 보고**: 같은 문제가 2번 이상 발생하면 즉시 사용자에게 알리고 함께 해결한다
 - **적극적 질문**: 구현 중 어려움이 있거나 선택이 필요하면 맥락이 이해될 때까지 추가 질문한다
+- **기존 코드 참고 필수**: 새로운 파일/컴포넌트를 만들 때 반드시 기존 코드를 충분히 읽고, 동일한 패턴과 스타일을 따른다

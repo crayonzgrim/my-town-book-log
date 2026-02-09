@@ -4,6 +4,7 @@ import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 import { BookCoverPlaceholder } from '../../../../components/BookCoverPlaceholder';
 import { SearchIcon } from '../../../../components/icons';
+import { PageHeader } from '../../../../components/PageHeader';
 
 type RegistrationOption = 'want-to-read' | 'currently-reading';
 
@@ -70,14 +71,10 @@ export default function RegistrationPage() {
         {/* Left: Search & Results */}
         <div className="flex-1 space-y-6">
           {/* Title */}
-          <div className="space-y-2">
-            <h1 className="text-2xl font-bold text-text-primary">
-              {t('registration.title')}
-            </h1>
-            <p className="text-sm text-text-secondary">
-              {t('registration.subtitle')}
-            </p>
-          </div>
+          <PageHeader title={t('registration.title')} />
+          <p className="text-sm text-text-secondary">
+            {t('registration.subtitle')}
+          </p>
 
           {/* Search Bar */}
           <form onSubmit={handleSearch} className="flex gap-2">

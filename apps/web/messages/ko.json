@@ -15,6 +15,7 @@
     "home": "Home",
     "myBooks": "My Books",
     "bookLists": "Book Lists",
+    "groups": "Groups",
     "search": "Search"
   },
   "home": {
@@ -91,6 +92,88 @@
         "description": "다음에 읽을 책을 고민 중이라면 이 목록을 참고하세요."
       }
     }
+  },
+  "groups": {
+    "title": "독서 모임",
+    "subtitle": "함께 읽고 이야기를 나눌 독서 모임을 찾아보세요",
+    "memberCount": "{count}명",
+    "currentlyReading": "현재 읽는 책",
+    "createGroup": "모임 만들기",
+    "joinGroup": "가입하기",
+    "joined": "가입됨",
+    "myGroups": "내 그룹",
+    "myGroupsEmpty": "아직 가입한 모임이 없습니다",
+    "recommendedGroups": "추천 그룹",
+    "recommendedSubtitle": "내 지역 근처의 독서 모임을 만나보세요",
+    "noGroups": "아직 참여 중인 모임이 없습니다",
+    "categories": {
+      "all": "전체",
+      "fiction": "소설",
+      "nonFiction": "비소설",
+      "selfHelp": "자기계발",
+      "sciFi": "SF/판타지",
+      "classics": "고전문학"
+    }
+  },
+  "groupDetail": {
+    "breadcrumb": "Groups",
+    "members": "멤버 {count}명",
+    "createdAt": "{date} 생성",
+    "currentBook": "현재 읽는 책",
+    "changeBook": "책 변경",
+    "readBy": "2월 15일까지 읽기",
+    "groupProgress": "그룹 진행률",
+    "progressStatus": "{total}명 중 {done}명 완료 ({percent}%)",
+    "nextMeeting": "다음 모임",
+    "attend": "참석하기",
+    "attendees": "{count}명 참석 예정",
+    "membersTitle": "멤버",
+    "leader": "모임장",
+    "showMore": "+{count}명 더보기",
+    "comments": "책에 대한 코멘트",
+    "commentCount": "{count}개의 코멘트",
+    "commentPlaceholder": "이 책에 대한 생각을 공유해주세요...",
+    "writeComment": "코멘트 작성",
+    "timeAgo": {
+      "hours": "{count}시간 전",
+      "yesterday": "어제",
+      "days": "{count}일 전"
+    }
+  },
+  "joinGroupDialog": {
+    "title": "{name} 가입하기",
+    "memberCount": "현재 회원 수: {count}명",
+    "thisMonthBook": "이번 달 읽는 책: {book}",
+    "fee": "참가비: {amount}",
+    "free": "무료",
+    "introLabel": "자기소개 (선택)",
+    "introPlaceholder": "간단한 자기소개와 가입 동기를 작성해주세요",
+    "cancel": "취소",
+    "join": "가입하기"
+  },
+  "createGroup": {
+    "title": "새 그룹 만들기",
+    "basicInfo": "기본 정보",
+    "imageUpload": "이미지 업로드",
+    "imageHint": "권장 크기: 400x400px, 최대 2MB",
+    "groupName": "그룹 이름",
+    "groupNameRequired": "그룹 이름 *",
+    "groupNamePlaceholder": "그룹 이름을 입력하세요",
+    "groupDescription": "그룹 소개",
+    "groupDescriptionPlaceholder": "그룹에 대해 소개해주세요",
+    "bookToRead": "함께 읽을 책",
+    "bookSelect": "도서 선택",
+    "bookSearchPlaceholder": "책을 검색하세요",
+    "readDeadline": "읽기 마감일",
+    "datePlaceholder": "날짜 선택",
+    "offlineMeeting": "오프라인 모임 (선택)",
+    "meetingDate": "모임 날짜",
+    "meetingTime": "모임 시간",
+    "timePlaceholder": "시간 선택",
+    "meetingPlace": "모임 장소",
+    "meetingPlacePlaceholder": "모임 장소를 입력하세요",
+    "cancel": "취소",
+    "submit": "그룹 만들기"
   },
   "myBooks": {
     "title": "My Books",

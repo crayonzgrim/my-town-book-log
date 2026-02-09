@@ -15,6 +15,7 @@
     "home": "Home",
     "myBooks": "My Books",
     "bookLists": "Book Lists",
+    "groups": "Groups",
     "search": "Search"
   },
   "home": {
@@ -91,6 +92,88 @@
         "description": "Not sure what to read? Check out this curated recommendation list."
       }
     }
+  },
+  "groups": {
+    "title": "Reading Groups",
+    "subtitle": "Find book clubs to read and discuss together",
+    "memberCount": "{count} members",
+    "currentlyReading": "Currently Reading",
+    "createGroup": "Create Group",
+    "joinGroup": "Join",
+    "joined": "Joined",
+    "myGroups": "My Groups",
+    "myGroupsEmpty": "You haven't joined any groups yet",
+    "recommendedGroups": "Recommended Groups",
+    "recommendedSubtitle": "Discover reading groups near you",
+    "noGroups": "You haven't joined any groups yet",
+    "categories": {
+      "all": "All",
+      "fiction": "Fiction",
+      "nonFiction": "Non-Fiction",
+      "selfHelp": "Self-Help",
+      "sciFi": "Sci-Fi / Fantasy",
+      "classics": "Classics"
+    }
+  },
+  "groupDetail": {
+    "breadcrumb": "Groups",
+    "members": "{count} members",
+    "createdAt": "Created {date}",
+    "currentBook": "Currently Reading",
+    "changeBook": "Change Book",
+    "readBy": "Read by Feb 15",
+    "groupProgress": "Group Progress",
+    "progressStatus": "{done} of {total} finished ({percent}%)",
+    "nextMeeting": "Next Meeting",
+    "attend": "Attend",
+    "attendees": "{count} attending",
+    "membersTitle": "Members",
+    "leader": "Leader",
+    "showMore": "+{count} more",
+    "comments": "Comments on the Book",
+    "commentCount": "{count} comments",
+    "commentPlaceholder": "Share your thoughts on this book...",
+    "writeComment": "Write Comment",
+    "timeAgo": {
+      "hours": "{count}h ago",
+      "yesterday": "Yesterday",
+      "days": "{count}d ago"
+    }
+  },
+  "joinGroupDialog": {
+    "title": "Join {name}",
+    "memberCount": "Current members: {count}",
+    "thisMonthBook": "This month's book: {book}",
+    "fee": "Fee: {amount}",
+    "free": "Free",
+    "introLabel": "Introduction (Optional)",
+    "introPlaceholder": "Write a brief introduction and your reason for joining",
+    "cancel": "Cancel",
+    "join": "Join"
+  },
+  "createGroup": {
+    "title": "Create New Group",
+    "basicInfo": "Basic Info",
+    "imageUpload": "Upload Image",
+    "imageHint": "Recommended: 400x400px, max 2MB",
+    "groupName": "Group Name",
+    "groupNameRequired": "Group Name *",
+    "groupNamePlaceholder": "Enter group name",
+    "groupDescription": "Description",
+    "groupDescriptionPlaceholder": "Introduce your group",
+    "bookToRead": "Book to Read Together",
+    "bookSelect": "Select a Book",
+    "bookSearchPlaceholder": "Search for a book",
+    "readDeadline": "Reading Deadline",
+    "datePlaceholder": "Select date",
+    "offlineMeeting": "Offline Meeting (Optional)",
+    "meetingDate": "Meeting Date",
+    "meetingTime": "Meeting Time",
+    "timePlaceholder": "Select time",
+    "meetingPlace": "Meeting Place",
+    "meetingPlacePlaceholder": "Enter meeting location",
+    "cancel": "Cancel",
+    "submit": "Create Group"
   },
   "myBooks": {
     "title": "My Books",

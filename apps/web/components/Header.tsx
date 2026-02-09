@@ -9,6 +9,7 @@ const NAV_KEYS = [
   { key: "home", href: "/home" },
   { key: "myBooks", href: "/my-books" },
   { key: "bookLists", href: "/book-lists" },
+  { key: "groups", href: "/groups" },
   { key: "search", href: "/search" },
 ] as const;
 
